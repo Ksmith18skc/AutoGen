@@ -2,6 +2,7 @@ An Autocomplete Trie:
 
 The purpose of this project was to explore the Abstract Data Type of a Trie. We wanted to create an application that could try and predict the next character of a string.
 The trie serves as a lightweight language model that predicts the most probable next character or word given a prefix.
+
 Our system mimics the behavior of modern autocomplete engines by ranking likely continuations. The system calculates frequency distributions of possible continuations at each node, effectively modeling the probability of each next character. Our approach simulates the predictive capacity of statistical language models without requiring heavy neural networks.
 
 This project created a trie with every word in the English dictionary. We also created a GUI which shows the next likely character. These combined create an interactive user interface to show live predictions on what the next letter could be. This project used Visual Studio Code, JavaFX, and an online dictionary for creating the trie. One of the challenges we faced was using JavaFX in an interesting way. We were able to adjust it to our satisfaction after some time.
